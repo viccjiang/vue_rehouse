@@ -6,7 +6,7 @@
       <img
         style="
           height: 70vh;
-          background-image: url(https://storage.googleapis.com/vue-course-api.appspot.com/jiangs2022vue3/1649503318659.jpg?GoogleAccessId=firebase-adminsdk-zzty7%40vue-course-api.iam.gserviceaccount.com&Expires=1742169600&Signature=UXZKvjIy7LwCITDs60RfAb%2BjMAxzeDVQT6DR8joBI3Am6utPx2gJZzKzBz%2FjSRqJlnmSxDC1IIBMOR59ONmBYiE9Ag%2F0QLSBzQ9CjuB0ufKqVC%2Fbdr6YpxKvGBD4Umk15ieZXk%2FEHW4umcZZ%2BMjE%2FVFG3y2yMGuGeZ5WOguoVdh%2BkJninCzHB44ifvqoMsZsc03YzAc570%2FZAlE2%2ByWvfK4mJVz46b%2FsK%2FOF4UXvZV%2Fs2XYYmU8fhioNjr6D6rLrnkS0KtqvxBtGstBMeMR81SRnrcfz10YxHBXxNN5%2FHxd1hl%2BSUod7%2BzBIjln6tV8%2BjhoR%2FiR0ipqpIdbY0D3rbA%3D%3D);
+          background-image: url(https://storage.googleapis.com/vue-course-api.appspot.com/jiangs2022vue3/1649503318659.jpg);
           background-size: cover;
           background-position: center bottom;
           object-fit: cover;
